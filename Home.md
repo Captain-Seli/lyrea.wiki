@@ -1,1 +1,1 @@
-Welcome to the lyrea wiki! This will be used like Confluence to create Epics, User Stories, Requirements, and plan sprints.
+Welcome to the Lyrea Companion App wiki! This will be used like Confluence to create Epics, User Stories, Requirements, and plan sprints.
