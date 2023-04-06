@@ -1,6 +1,6 @@
 As a user, I want to create an account on the Lyrean Companion Application so that I can log in and access the features that are available to me.
 
-Requirements:
+**Requirements:**
 
 * The application should have a registration page where users can create a new account by providing a username, email address, and password.
 * Passwords should be securely stored in the database using hashing and salting techniques.
